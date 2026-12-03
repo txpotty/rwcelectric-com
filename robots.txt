@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rwcelectric.com/sitemap.xml
